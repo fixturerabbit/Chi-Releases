@@ -8,15 +8,22 @@
       "name": "Chi.",
       "bundleIdentifier": "com.dentnote.ios",
       "developerName": "Chi. Dental",
-      "version": "1.2.1",
-      "versionDate": "2026-12-26T01:17:00Z",
-      "versionDescription": "1. HIS 速写支持直接粘贴到对话框修改再拆 8 栏（带标题 0 秒离线精准拆，无标题自动走 AI）\n2. HIS 病历栏新增显眼红色「一键清空」按钮\n3. 新增方案三底部接力连打 + ESP32-S3 板载 BOOT 物理键触发 + 自动回连蓝牙\n4. 8 栏 1:1 对齐医院 HIS 门诊病历顺序与名称",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/fixturerabbit/Chi-Releases@main/Chi-v1.2.1-unsigned.ipa",
+      "version": "1.2.2",
+      "versionDate": "2026-12-30T03:11:00Z",
+      "versionDescription": "1. 新增「拍片拉直」CT屏幕快拍存档（VisionKit自动裁黑边透视拉直，支持连拍多张切面纯本地存档）\n2. 预约卡片「写病历」右侧新增「约复诊」快捷按钮，并修复时间 10:00 折行\n3. 预约状态精简为「待就诊 / 已完成 / 已取消」3项\n4. 新增美亚 CBCT 影像所见点选速写器（HIS速写与写病历双入口）\n5. 新增 App 内免密「检查更新」与轻松签软件源一键更新",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/fixturerabbit/Chi-Releases@main/Chi-v1.2.2-unsigned.ipa",
       "localizedDescription": "口腔医生专用原生 iOS 预约排班、FDI 牙位图、电子病历与医院内网 HIS 无线速写助手（支持 ESP32-S3 免驱键盘）。",
       "iconURL": "https://cdn.jsdelivr.net/gh/fixturerabbit/Chi-Releases@main/icon.png",
       "tintColor": "0D9488",
-      "size": 3336634,
+      "size": 3470218,
       "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-30T03:11:00Z",
+          "localizedDescription": "1. 新增「拍片拉直」CT屏幕快拍存档（自动去黑边拉直）\n2. 预约卡片新增「约复诊」按钮 + 精简为 3 项状态 + 修复 10:00 折行\n3. 新增美亚 CBCT 影像所见点选速写器\n4. 新增 App 内免密检查更新与轻松签软件源",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/fixturerabbit/Chi-Releases@main/Chi-v1.2.2-unsigned.ipa",
+          "size": 3470218
+        },
         {
           "version": "1.2.1",
           "date": "2026-12-26T01:17:00Z",
